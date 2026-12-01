@@ -79,5 +79,5 @@ If this policy changes, we'll update the date at the top and publish the new ver
 
 Questions, or want your data deleted? Contact Levi Crown:
 
-- Telegram: [t.me/hachi0427](https://t.me/hachi0427)
+- Telegram: [t.me/levicrown](https://t.me/levicrown)
 - GitHub: [github.com/Levi-crown/NasaanKana](https://github.com/Levi-crown/NasaanKana)

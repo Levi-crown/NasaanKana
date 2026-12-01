@@ -76,5 +76,5 @@ If these terms change, we'll update the date at the top and publish the new vers
 
 ## 14. Contact
 
-- Telegram: [t.me/hachi0427](https://t.me/hachi0427)
+- Telegram: [t.me/levicrown](https://t.me/levicrown)
 - GitHub: [github.com/Levi-crown/NasaanKana](https://github.com/Levi-crown/NasaanKana)

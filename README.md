@@ -211,7 +211,7 @@ Nasaan Kana? is free to use, but it is not open source. See the [License](LICENS
 Found a bug, have an idea to make the app better, or want something added in a future update? Message me on Telegram. Just tap a button below.
 
 <p align="center">
-  <a href="https://t.me/hachi0427"><img src="https://img.shields.io/badge/Telegram-Tap%20to%20chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Tap to chat on Telegram"></a>
+  <a href="https://t.me/levicrown"><img src="https://img.shields.io/badge/Telegram-Tap%20to%20chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Tap to chat on Telegram"></a>
 </p>
 
 ## Support
