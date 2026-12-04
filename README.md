@@ -1,21 +1,3 @@
-<h1 align="center">Nasaan Kana?</h1>
-
-<p align="center"><i>"Nasaan ka na?"</i> is Filipino for <b>"Where are you?"</b></p>
-
-## About
-
-Nasaan Kana? is a free Android app for family and friends. It shows the people in your circle on a live map, lets you chat with them, and lets you look back at the places they have visited. There are no ads and no subscriptions, just a simple way to stay connected with the people who matter to you.
-
-It was made in the Philippines, but it isn't only for the Philippines. You can use it anywhere in the world, and your circle can be spread across different countries.
-
-**A note on satellite view:** only the Satellite map is affected by this. It uses free imagery, so it isn't as sharp as the one in paid map apps. Some places may look blurry or hazy, or show older pictures, especially when you zoom in close. This is a limit of the free imagery, not of your phone or your connection. The Default and Streets maps are always sharp.
-
-## Privacy
-
-Nasaan Kana? is end-to-end encrypted. Your location, history, messages, photos and videos are encrypted on your phone, so only the people in your circle can see them. The server deletes history, messages, photos and videos after 24 hours. Your phone keeps its own encrypted copy of your chat and location history until you uninstall the app, sign out or leave the circle.
-
-<br>
-
 <p align="center">
   <img src="assets/hero.svg" width="100%" alt="Nasaan Kana? Stay close. Stay safe. Pins on a turning globe joined by routes, with Kuromi peeking over the edge.">
 </p>
@@ -32,6 +14,22 @@ Nasaan Kana? is end-to-end encrypted. Your location, history, messages, photos a
   <img src="https://img.shields.io/badge/price-free-9b5cf6?style=flat-square&labelColor=1a1325" alt="Free">
   <img src="https://img.shields.io/badge/ads-none-9b5cf6?style=flat-square&labelColor=1a1325" alt="No ads">
 </p>
+
+<br>
+
+## About
+
+<p align="center"><i>"Nasaan ka na?"</i> is Filipino for <b>"Where are you?"</b></p>
+
+Nasaan Kana? is a free Android app for family and friends. It shows the people in your circle on a live map, lets you chat with them, and lets you look back at the places they have visited. There are no ads and no subscriptions, just a simple way to stay connected with the people who matter to you.
+
+It was made in the Philippines, but it isn't only for the Philippines. You can use it anywhere in the world, and your circle can be spread across different countries.
+
+**A note on satellite view:** only the Satellite map is affected by this. It uses free imagery, so it isn't as sharp as the one in paid map apps. Some places may look blurry or hazy, or show older pictures, especially when you zoom in close. This is a limit of the free imagery, not of your phone or your connection. The Default and Streets maps are always sharp.
+
+## Privacy
+
+Nasaan Kana? is end-to-end encrypted. Your location, history, messages, photos and videos are encrypted on your phone, so only the people in your circle can see them. The server deletes history, messages, photos and videos after 24 hours. Your phone keeps its own encrypted copy of your chat and location history until you uninstall the app, sign out or leave the circle.
 
 <br>
 
