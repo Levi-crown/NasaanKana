@@ -213,14 +213,20 @@ Only download the app from Releases. A copy that was changed and re-signed by so
 
 ### Built with
 
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-  <img src="https://img.shields.io/badge/Google%20Play%20services-34A853?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play services">
-  <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
+<p align="center">
+  <img src="https://cdn.simpleicons.org/kotlin" width="40" height="40" alt="Kotlin" title="Kotlin">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/jetpackcompose" width="40" height="40" alt="Jetpack Compose" title="Jetpack Compose">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/materialdesign/757575/BDBDBD" width="40" height="40" alt="Material Design" title="Material Design">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/android" width="40" height="40" alt="Android" title="Android">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/androidstudio" width="40" height="40" alt="Android Studio" title="Android Studio">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/gradle/02303A/FFFFFF" width="40" height="40" alt="Gradle" title="Gradle">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/firebase" width="40" height="40" alt="Firebase" title="Firebase">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googleplay" width="40" height="40" alt="Google Play services" title="Google Play services">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/sqlite/003B57/FFFFFF" width="40" height="40" alt="SQLite" title="SQLite">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/maplibre" width="40" height="40" alt="MapLibre" title="MapLibre">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/openstreetmap" width="40" height="40" alt="OpenStreetMap" title="OpenStreetMap">&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tomtom" width="40" height="40" alt="TomTom" title="TomTom">&nbsp;&nbsp;
 </p>
-
-Plus AndroidX (WorkManager, DataStore, Navigation, Biometric, Lifecycle) and Kotlin Coroutines.
 
 ## Legal
 
