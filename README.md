@@ -21,15 +21,17 @@
 
 <p align="center"><i>"Nasaan ka na?"</i> is Filipino for <b>"Where are you?"</b></p>
 
-Nasaan Kana? is a free Android app for family and friends. It shows the people in your circle on a live map, lets you chat with them, and lets you look back at the places they have visited. There are no ads and no subscriptions, just a simple way to stay connected with the people who matter to you.
+Nasaan Kana? is a free Android app for family and friends. You can see everyone in your circle on a live map, chat with them, and check the places they've been. It has no ads and no subscription.
 
-It was made in the Philippines, but it isn't only for the Philippines. You can use it anywhere in the world, and your circle can be spread across different countries.
+I made it in the Philippines, but it works anywhere in the world, and the people in your circle can live in different countries.
 
-**A note on satellite view:** only the Satellite map is affected by this. It uses free imagery, so it isn't as sharp as the one in paid map apps. Some places may look blurry or hazy, or show older pictures, especially when you zoom in close. This is a limit of the free imagery, not of your phone or your connection. The Default and Streets maps are always sharp.
+The Satellite map uses free imagery, so it's less sharp than the satellite view in paid map apps. Some places look blurry or hazy or show older photos, mostly when you zoom in close. That comes from the imagery, so your phone and your connection aren't the cause. The Default and Streets maps stay sharp.
 
 ## Privacy
 
-Nasaan Kana? is end-to-end encrypted. Your location, history, messages, photos and videos are encrypted on your phone, so only the people in your circle can see them. The server deletes history, messages, photos and videos after 24 hours. Your phone keeps its own encrypted copy of your chat and location history until you uninstall the app, sign out or leave the circle.
+Your location, history, messages, photos and videos are end-to-end encrypted on your phone before they're sent, and only the people in your circle can read them.
+
+The online copy of your history, messages, photos and videos is deleted after 24 hours. Your chat and location history also stay on your phone in an encrypted copy, so you can still scroll back through old messages or open last week's or last month's history. That copy goes away only when you uninstall the app, sign out or leave the circle.
 
 <br>
 
