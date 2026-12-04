@@ -12,7 +12,7 @@ It was made in the Philippines, but it isn't only for the Philippines. You can u
 
 ## Privacy
 
-Nasaan Kana? is end-to-end encrypted. Your location, history, messages, photos and videos are encrypted on your phone, so only the people in your circle can see them. History, messages, photos and videos are automatically deleted after 24 hours.
+Nasaan Kana? is end-to-end encrypted. Your location, history, messages, photos and videos are encrypted on your phone, so only the people in your circle can see them. The server deletes history, messages, photos and videos after 24 hours. Your phone keeps its own encrypted copy of your chat and location history until you uninstall the app, sign out or leave the circle.
 
 <br>
 
@@ -88,7 +88,7 @@ From creating your account to settings. Every screen comes in light and dark.
   <tr>
     <td width="34%" valign="middle">
       <h3>6. History</h3>
-      <p>Stops, trips and distance for the last 24 hours, by car, bike or on foot.</p>
+      <p>Stops, trips and distance by car, bike or on foot. Past days stay on your phone, so you can still open last week or last month.</p>
     </td>
     <td width="33%" align="center"><img src="assets/tour-history-light.webp" width="230" alt="History screen with the day's stops and trips (light)"></td>
     <td width="33%" align="center"><img src="assets/tour-history-dark.webp" width="230" alt="History screen with the day's stops and trips (dark)"></td>
@@ -96,7 +96,7 @@ From creating your account to settings. Every screen comes in light and dark.
   <tr>
     <td width="34%" valign="middle">
       <h3>7. Messages</h3>
-      <p>Chat, photos, short videos and SOS. Tap the smiley in the message box for every emoji, right in your message. Arrivals are posted for you.</p>
+      <p>Chat, photos, short videos and SOS. Tap the smiley in the message box for every emoji, right in your message. When someone reaches a saved place, the chat says so. Older messages stay on your phone after the server deletes them.</p>
     </td>
     <td width="33%" align="center"><img src="assets/tour-messages-light.webp" width="230" alt="Messages screen with the emoji panel open (light)"></td>
     <td width="33%" align="center"><img src="assets/tour-messages-dark.webp" width="230" alt="Messages screen with the emoji panel open (dark)"></td>
@@ -104,7 +104,7 @@ From creating your account to settings. Every screen comes in light and dark.
   <tr>
     <td width="34%" valign="middle">
       <h3>8. Places</h3>
-      <p>Save places like Home or School and get notified when someone arrives or leaves.</p>
+      <p>Save places like Home or School. Your circle gets a notification when someone arrives or leaves, and you get one on your own phone when you arrive.</p>
     </td>
     <td width="33%" align="center"><img src="assets/tour-places-light.webp" width="230" alt="Place editor: Home with a 150 m radius (light)"></td>
     <td width="33%" align="center"><img src="assets/tour-places-dark.webp" width="230" alt="Place editor: Home with a 150 m radius (dark)"></td>
@@ -147,8 +147,8 @@ From creating your account to settings. Every screen comes in light and dark.
   <tr>
     <td valign="top">
       <img src="assets/icons/clock-countdown.svg" width="44" alt=""><br>
-      <b>Gone after 24 hours</b><br>
-      History, messages, photos and videos delete themselves. Accounts that are not used for 30 days are deleted as well.
+      <b>Off the server after 24 hours</b><br>
+      The server deletes history, messages, photos and videos after a day. Your own copy of the chat and history stays on your phone, encrypted. Accounts that are not used for 30 days are deleted.
     </td>
     <td valign="top">
       <img src="assets/icons/ghost.svg" width="44" alt=""><br>
@@ -158,7 +158,7 @@ From creating your account to settings. Every screen comes in light and dark.
   </tr>
 </table>
 
-No ads, no tracking, no subscriptions.
+There are no ads, no tracking and no subscriptions.
 
 ## Download
 
@@ -167,11 +167,11 @@ Get the newest version from **[Releases](https://github.com/Levi-crown/NasaanKan
 > [!IMPORTANT]
 > **Make sure you download the latest version.** Pick the release marked **Latest**, not an older one. Older versions miss fixes and new features, and some things, like seeing who has read your message or who is offline, only work right when everyone in your circle is up to date. When the app tells you there's a new version, update right away.
 
-| File | Pick this if |
-| :--- | :--- |
-| `NasaanKana-x.x.x-arm64-v8a.apk` | You have a phone from the last few years. Most people need this one. |
-| `NasaanKana-x.x.x-armeabi-v7a.apk` | You have an older phone. |
-| `NasaanKana-x.x.x-universal.apk` | You're not sure which one. It works on every phone but is a bigger download. |
+Download `NasaanKana-x.x.x-android.apk`. It is one file that works on every Android phone, new or old.
+
+**Android says "App not installed"?** The copy already on your phone came from somewhere else and was signed with a different key, so Android won't install over it. Uninstall the old copy first, then install the new one. Uninstalling removes the chat and history saved on that phone.
+
+Only download the app from Releases. A copy that was changed and re-signed by someone else won't open.
 
 **Already have it?** You'll get a notification when a new version is out, and you can update right inside the app from **Settings**.
 
