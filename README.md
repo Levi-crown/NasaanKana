@@ -33,6 +33,9 @@ Your location, history, messages, photos and videos are end-to-end encrypted on 
 
 The online copy of your history, messages, photos and videos is deleted after 24 hours. Your chat and location history also stay on your phone in an encrypted copy, so you can still scroll back through old messages or open last week's or last month's history. That copy goes away only when you uninstall the app, sign out or leave the circle.
 
+> [!WARNING]
+> If you forget your password and reset it by email, your data is gone. Your password locks your encryption keys, and nobody can open them without it, me included. After the reset you start over with new keys: you're removed from your circles and lose the chat and history from them. Ask someone in each circle for a new invite to join again.
+
 <br>
 
 ## Take a tour
