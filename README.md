@@ -77,7 +77,23 @@ From creating your account to settings. Every screen comes in light and dark.
   </tr>
   <tr>
     <td width="34%" valign="middle">
-      <h3>5. Tap anyone</h3>
+      <h3>5. Streets and Satellite</h3>
+      <p>Tap the layers button to switch the map. Streets shows roads, parks and rivers in full color. Satellite shows real photos from above. Default follows your light or dark theme.</p>
+    </td>
+    <td width="33%" align="center"><img src="assets/tour-streets-light.webp" width="230" alt="Map in the Streets style (light)"></td>
+    <td width="33%" align="center"><img src="assets/tour-satellite-dark.webp" width="230" alt="Map in the Satellite style (dark)"></td>
+  </tr>
+  <tr>
+    <td width="34%" valign="middle">
+      <h3>6. Live traffic</h3>
+      <p>Tap the traffic light button to see traffic on the roads: green is moving, orange is slow and red is heavy. It refreshes every couple of minutes while the map is open.</p>
+    </td>
+    <td width="33%" align="center"><img src="assets/tour-traffic-light.webp" width="230" alt="Map with live traffic on the roads (light)"></td>
+    <td width="33%" align="center"><img src="assets/tour-traffic-dark.webp" width="230" alt="Map with live traffic on the roads (dark)"></td>
+  </tr>
+  <tr>
+    <td width="34%" valign="middle">
+      <h3>7. Tap anyone</h3>
       <p>See their address, the weather where they are (in °C or °F), battery, speed and connection. Get directions, open their history or send a message.</p>
     </td>
     <td width="33%" align="center"><img src="assets/tour-person-light.webp" width="230" alt="Details for Dad: address, weather, speed, battery and connection (light)"></td>
@@ -85,7 +101,7 @@ From creating your account to settings. Every screen comes in light and dark.
   </tr>
   <tr>
     <td width="34%" valign="middle">
-      <h3>6. History</h3>
+      <h3>8. History</h3>
       <p>Stops, trips and distance by car, bike or on foot. Past days stay on your phone, so you can still open last week or last month.</p>
     </td>
     <td width="33%" align="center"><img src="assets/tour-history-light.webp" width="230" alt="History screen with the day's stops and trips (light)"></td>
@@ -93,7 +109,7 @@ From creating your account to settings. Every screen comes in light and dark.
   </tr>
   <tr>
     <td width="34%" valign="middle">
-      <h3>7. Messages</h3>
+      <h3>9. Messages</h3>
       <p>Chat, photos, short videos and SOS. Tap the smiley in the message box for every emoji, right in your message. When someone reaches a saved place, the chat says so. Older messages stay on your phone after the server deletes them.</p>
     </td>
     <td width="33%" align="center"><img src="assets/tour-messages-light.webp" width="230" alt="Messages screen with the emoji panel open (light)"></td>
@@ -101,7 +117,7 @@ From creating your account to settings. Every screen comes in light and dark.
   </tr>
   <tr>
     <td width="34%" valign="middle">
-      <h3>8. Places</h3>
+      <h3>10. Places</h3>
       <p>Save places like Home or School. Your circle gets a notification when someone arrives or leaves, and you get one on your own phone when you arrive.</p>
     </td>
     <td width="33%" align="center"><img src="assets/tour-places-light.webp" width="230" alt="Place editor: Home with a 150 m radius (light)"></td>
@@ -109,7 +125,7 @@ From creating your account to settings. Every screen comes in light and dark.
   </tr>
   <tr>
     <td width="34%" valign="middle">
-      <h3>9. Invite your people</h3>
+      <h3>11. Invite your people</h3>
       <p>Show a QR code or send a short code. Each code works once and expires after 24 hours. You can be in up to 3 circles, with up to 10 people in each.</p>
     </td>
     <td width="33%" align="center"><img src="assets/tour-invite-light.webp" width="230" alt="Invite screen with a QR code (light)"></td>
@@ -117,7 +133,7 @@ From creating your account to settings. Every screen comes in light and dark.
   </tr>
   <tr>
     <td width="34%" valign="middle">
-      <h3>10. Settings</h3>
+      <h3>12. Settings</h3>
       <p>Edit your profile and photo, switch between light and dark, pick a map style, turn on ghost mode or app lock, and update the app.</p>
     </td>
     <td width="33%" align="center"><img src="assets/tour-settings-light.webp" width="230" alt="Settings screen (light)"></td>
