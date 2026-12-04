@@ -17,7 +17,7 @@ Nasaan Kana? is end-to-end encrypted. Your location, history, messages, photos a
 <br>
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Nasaan Kana? Your family on one live map: Mom at home, Migo walking, Lia at the cafe.">
+  <img src="assets/hero.svg" width="100%" alt="Nasaan Kana? Stay close. Stay safe. Pins on a turning globe joined by routes, with Kuromi peeking over the edge.">
 </p>
 
 <p align="center">
