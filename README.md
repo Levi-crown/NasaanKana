@@ -205,6 +205,7 @@ Only download the app from Releases. A copy that was changed and re-signed by so
 | **Map tiles** | [OpenFreeMap](https://openfreemap.org) |
 | **Satellite imagery** | © [Esri](https://www.esri.com), Maxar and the GIS user community |
 | **Weather** | [Open-Meteo.com](https://open-meteo.com) (CC BY 4.0) |
+| **Live traffic** | © [TomTom](https://www.tomtom.com) |
 | **Map engine** | [MapLibre Native](https://maplibre.org) (BSD-2-Clause) |
 | **Emoji** | Apple emoji artwork © Apple Inc., from [emoji-data](https://github.com/iamcal/emoji-data) |
 | **Icons** | [Phosphor Icons](https://phosphoricons.com) (MIT) |
@@ -219,7 +220,23 @@ Only download the app from Releases. A copy that was changed and re-signed by so
   <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
 </p>
 
-Plus AndroidX (WorkManager, DataStore, Navigation, Biometric, Lifecycle) and Kotlin Coroutines.
+| Part | What it uses |
+| :--- | :--- |
+| Language and UI | Kotlin, Jetpack Compose, Material 3 |
+| Glass effects | [Haze](https://github.com/chrisbanes/haze) for the blur behind cards and bars |
+| App structure | AndroidX ViewModel, Lifecycle and Navigation Compose, Kotlin Coroutines and Flow |
+| Accounts and sync | Firebase Authentication and Cloud Firestore |
+| Encryption | AES-256-GCM, PBKDF2 to turn your password into a key, Android Keystore for the keys on your phone |
+| Saved on your phone | Encrypted SQLite for chat and history, Jetpack DataStore for settings |
+| Location | Google Play services fused location and activity recognition |
+| Maps | MapLibre Native with OpenFreeMap and OpenStreetMap, Esri satellite imagery, TomTom live traffic |
+| Weather | Open-Meteo |
+| Photos and videos | AndroidX Media3 (Transformer to shrink videos, ExoPlayer to play them) |
+| Background work | Foreground location service and WorkManager |
+| App lock | AndroidX Biometric (fingerprint, face or screen lock) |
+| Invite QR codes | ZXing |
+| Networking | OkHttp |
+| Build | Gradle with the Android Gradle Plugin, R8 to shrink and obfuscate. Runs on Android 8.0 and up. |
 
 ## Legal
 
